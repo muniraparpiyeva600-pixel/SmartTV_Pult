@@ -1,0 +1,24 @@
+===========================================================
+  SmartTV_Pult.apk — GitHub Actions orqali APK yig'ish!
+===========================================================
+
+Android Studio o'rnatish shart emas — GitHub Actions bulutda
+o'zi SmartTV_Pult.apk ni yig'ib beradi (~1.5 daqiqa):
+
+1) GitHub'da yangi repository oching (masalan: SmartTV_Pult).
+2) Ushbu zip ichidagi BARCHA fayl va papkalarni (shu jumladan
+   yashirin .github/workflows/build_apk.yml faylini ham!)
+   o'sha repository'ga yuklang (push qiling).
+3) Repository'da  Actions  bo'limiga kiring ->
+   "Build SmartTV_Pult.apk" tugashini kuting (yashil belgi).
+4) Pastdagi  Artifacts  bo'limidan  SmartTV_Pult-APK  ni
+   yuklab olib, telefoningizga o'rnating!
+
+Ilova imkoniyatlari:
+- Bir xil Wi-Fi da TV ekrani JONLI ko'rinadi ("Ekran" bo'limi).
+- Telefondagi ekranga tegsangiz -> TV da o'sha joy bosiladi!
+- "Pult" (strelkalar + OK), "Sichqon" (touchpad), "Ilovalar" bo'limlari.
+- Telefonning chap/o'ng ovoz tugmalari TV ovozini boshqaradi.
+- "Orqaga" tugmasi TV da orqaga qaytaradi (2 marta tez bossangiz -> Manzil).
+- "Wi-Fi dan topish" tugmasi kompyuter IP sini tarmoqda o'zi topadi.
+- Oxirgi ulangan TV havolasi saqlanib qoladi (keyingi safar avtomatik ulanadi).
